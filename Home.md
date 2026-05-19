@@ -40,83 +40,36 @@ Read first:
 
 ## Navigation
 
-Full navigation:
-
-Start here:
+Quick start:
 
 - [Quick Start](Quick-Start)
+- [Headless Happy Path](Headless-Happy-Path)
+- [Copy Paste Codex Prompts](Copy-Paste-Codex-Prompts)
 - [Install From Codex](Install-From-Codex)
-- [Headless First Direction](Headless-First-Direction)
 
-Headless usage:
+Core usage:
 
 - [Codex Chat Workflow](Codex-Chat-Workflow)
 - [Existing Codebase Mode](Existing-Codebase-Mode)
 - [Pending Decisions and Approvals](Pending-Decisions-and-Approvals)
 - [Handoffs and Evidence](Handoffs-and-Evidence)
-- [AGENTS md and Agent Instructions](AGENTS-md-and-Agent-Instructions)
-- [Workspace Attach and Project Lifecycle](Workspace-Attach-and-Project-Lifecycle)
 
-Architecture:
+Architecture and operations:
 
 - [MCP Plugin Architecture](MCP-Plugin-Architecture)
 - [Mission Control Daemon](Mission-Control-Daemon)
-- [Manager AI vs Codex Chat](Manager-AI-vs-Codex-Chat)
-- [Adaptive Agent Swarms](Adaptive-Agent-Swarms)
-- [MCP Bridge Endpoints](MCP-Bridge-Endpoints)
-- [Bridge Message Format](Bridge-Message-Format)
-
-Runners and providers:
-
 - [Runner Configuration](Runner-Configuration)
-- [Provider Autowiring](Provider-Autowiring)
-- [Troubleshooting CLI Runners](Troubleshooting-CLI-Runners)
-- [Dry Run Mode](Dry-Run-Mode)
-- [Runtime Configuration Reference](Runtime-Configuration-Reference)
-
-Safety and approvals:
-
-- [Safety and Security Model](Safety-and-Security-Model)
-- [Safe Mode](Safe-Mode)
-- [Approval Card Fallback Text](Approval-Card-Fallback-Text)
-- [Manager Questions](Manager-Questions)
-- [Evidence Review Checklist](Evidence-Review-Checklist)
-
-Debugging and operations:
-
 - [Diagnostics and Health Checks](Diagnostics-and-Health-Checks)
 - [Debugging Common Issues](Debugging-Common-Issues)
-- [Plugin Health Doctor](Plugin-Health-Doctor)
-- [Health Doctor Example Output](Health-Doctor-Example-Output)
-- [Logs and Runtime Folders](Logs-and-Runtime-Folders)
-- [Localhost Binding and Ports](Localhost-Binding-and-Ports)
-- [Recovery Planning](Recovery-Planning)
 
-Skills, prompts, and MCP catalogs:
-
-- [Skills and Prompts](Skills-and-Prompts)
-- [MCP Resources Catalog](MCP-Resources-Catalog)
-- [MCP Prompts Catalog](MCP-Prompts-Catalog)
-- [Swarm Modes Reference](Swarm-Modes-Reference)
-- [Agent Archetypes](Agent-Archetypes)
-- [Path Locks and Ownership](Path-Locks-and-Ownership)
-- [Validation Summary Reference](Validation-Summary-Reference)
-
-Development and project context:
+Contributor context:
 
 - [Development Guide](Development-Guide)
-- [Testing and Smoke Checks](Testing-and-Smoke-Checks)
 - [Contributor Rules for AI Agents](Contributor-Rules-for-AI-Agents)
-- [Docs Source Map](Docs-Source-Map)
-- [Codebase Map and Understanding](Codebase-Map-and-Understanding)
 - [Known Limitations and Non Goals](Known-Limitations-and-Non-Goals)
 - [Roadmap](Roadmap)
-- [Glossary](Glossary)
 
-Install and repair details:
-
-- [Headless Install and Autowire](Headless-Install-and-Autowire)
-- [Install Reports and Repair Mode](Install-Reports-and-Repair-Mode)
+Use `_Sidebar.md` for the full categorized navigation.
 
 ## Practical examples
 
@@ -132,4 +85,4 @@ Get the latest Mission Control handoff.
 
 ## Related pages
 
-Continue with [Headless First Direction](Headless-First-Direction), [MCP Plugin Architecture](MCP-Plugin-Architecture), [Mission Control Daemon](Mission-Control-Daemon), and [Roadmap](Roadmap).
+Continue with [Headless First Direction](Headless-First-Direction), [Headless Happy Path](Headless-Happy-Path), [Copy Paste Codex Prompts](Copy-Paste-Codex-Prompts), and [MCP Plugin Architecture](MCP-Plugin-Architecture).

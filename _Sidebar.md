@@ -1,6 +1,8 @@
 ## Start Here
 - [Home](Home)
 - [Quick Start](Quick-Start)
+- [Headless Happy Path](Headless-Happy-Path)
+- [Copy Paste Codex Prompts](Copy-Paste-Codex-Prompts)
 - [Headless First Direction](Headless-First-Direction)
 - [Install From Codex](Install-From-Codex)
 
